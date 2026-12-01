@@ -4,6 +4,7 @@
  * functions instead of a separate .c module, or function pointers like sway, so
  * that they will simply compile out if the chosen #defines leave them unused.
  */
+#include "xdg-shell-protocol.h"
 
 /* Leave these functions first; they're used in the others */
 static inline int
